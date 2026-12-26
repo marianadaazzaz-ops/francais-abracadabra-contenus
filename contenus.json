@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "lessons": [
+    {
+      "id": "extra-bibliotheque-magique",
+      "title": "À la bibliothèque du château",
+      "intro": "Une bibliothèque est un endroit où tu peux lire des livres. Pour demander un livre, dis : « Je voudrais un livre, s’il vous plaît. » Pour remercier une personne, dis : « Merci beaucoup ! » Un livre a une couverture et des pages.",
+      "story": "Un matin, Sidra, Céline et Aimene vont à la bibliothèque du château. Le petit dragon cherche un livre sur les étoiles. Céline demande : « Je voudrais un livre, s’il vous plaît. » La bibliothécaire lui donne un joli livre bleu. « Merci beaucoup ! » répond Céline. Aimene ouvre le livre et découvre une page avec une lune. Le dragon écoute leur lecture. Tous repartent heureux, avec de nouveaux mots à retenir.",
+      "words": [
+        "une bibliothèque",
+        "un livre",
+        "une page",
+        "une couverture",
+        "Je voudrais…",
+        "Merci beaucoup !"
+      ],
+      "quiz": {
+        "question": "Que dis-tu pour demander un livre poliment ?",
+        "answers": [
+          "Je voudrais un livre, s’il vous plaît.",
+          "Au revoir, livre !",
+          "Je suis un livre."
+        ],
+        "correct": 0
+      }
+    }
+  ]
+}
